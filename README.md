@@ -1,0 +1,1 @@
+AI-Powered News Summarizer. See backend/.env.example. Start backend on 8082 and frontend on 3000. Uses OpenAI API.
